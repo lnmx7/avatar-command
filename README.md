@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/avatar-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Avatar` `Utility` `Bot` `Code`
 
 ## 🚀 Setup
