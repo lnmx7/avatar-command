@@ -2,7 +2,7 @@
 
 > A ready slash command /avatar that shows any member's avatar in full size with PNG, JPG and WEBP download links; if they have a server-specific avatar it's shown along with a link to the global one.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/avatar-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/avatar-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Avatar` `Utility` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`avatar.js`](avatar.js).
 أمر سلاش /avatar جاهز: يعرض صورة أي عضو بحجم كبير مع روابط تحميل PNG وJPG وWEBP، وإذا عنده صورة خاصة بالسيرفر تظهر هي مع رابط الصورة العامة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/avatar-command/releases)
